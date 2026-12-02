@@ -8,6 +8,8 @@
     import PrDels from '../lib/assets/Del Profile Picture.png';
     import PrYsk from '../lib/assets/You should know profile picture.png';
     import PrTagpo from '../lib/assets/TagpoTeleSerye PH - Profile.png';
+    import PrAIDramaSeries from '../lib/assets/JC - AI Drama Series Logo.jpg';
+    
 
 
     // ---------- Tabs ----------
@@ -97,6 +99,15 @@
     //   so for those the hover shows the page name card instead. Add a `preview` embed link
     //   (for example a TikTok or Instagram post embed URL) if you want a live preview there.
     const channels = [
+         {
+            name: 'JC - AI Drama Series', // TODO
+            platform: 'Facebook',
+            url: 'https://www.facebook.com/profile.php?id=61596218400461', // TODO
+            avatar: PrAIDramaSeries , // TODO
+            youtubeChannelId: '', // TODO e.g. 'UCxxxxxxxxxxxxxxxxxxxxxx'
+            preview: ''
+        },
+
         {
             name: 'DramaVerse PH - JC', // TODO
             platform: 'Facebook',
@@ -201,6 +212,16 @@
     //   Add orientation: 'horizontal' | 'vertical' to override (needed for Vimeo, Drive and direct files that are vertical).
     const videos = [
         {
+            title: 'Tech-nically Yours - Part 4',
+            src: 'https://www.facebook.com/reel/1936253394421628',
+            poster: '',
+            tool: 'Google Flow', // TODO: add the AI generator you used
+            duration: '0:30', // TODO: add the video length, e.g. '1:00'
+            date: 'Nov 21, 2026',
+            tags: ['AI MicroDrama'],
+            description: 'Micro Drama about a Lovestory built on competitive IT Industry'
+        },
+        {
             title: 'Lihim sa ilalim ng sahig - Part 1',
             src: 'https://www.facebook.com/reel/1883244579787188',
             poster: '',
@@ -209,6 +230,16 @@
             date: 'Nov 15, 2026',
             tags: ['AI MicroDrama'],
             description: 'Horror Drama about the ex-wife locked on the floor'
+        },
+        {
+            title: 'Tech-nically Yours - Part 1',
+            src: 'https://www.facebook.com/reel/28254246354249165',
+            poster: '',
+            tool: 'Google Flow', // TODO: add the AI generator you used
+            duration: '0:22', // TODO: add the video length, e.g. '1:00'
+            date: 'Nov 14, 2026',
+            tags: ['AI MicroDrama'],
+            description: 'Micro Drama about a Lovestory built on competitive IT Industry'
         },
         {
             title: 'ANG DRIVER NA NA-INLOVE SA MASUNGIT NA CEO - Part 3',
